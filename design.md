@@ -86,7 +86,19 @@ Every measure is defined once and reused identically across SQL, `pytest`, the S
 
 ---
 
-## 8. Approval & Sign-Off (Day 7 Gate)
+## 8. Risks & Mitigations
+| Risk | Impact | Mitigation |
+| :--- | :--- | :--- |
+| **Thin public data for Saraku & Gorabalu** | Cannot reliably benchmark daily rates against Shivamogga APMC if market quotes are sparse. | Flag low-coverage varieties explicitly in the dashboard/report and confirm comparison scope with Shwetha Hegde (Open Point #1). |
+| **Missing APMC market days** (holidays, strikes, portal gaps) | Daily rate comparisons fail or distort averages if gaps are silently forward-filled. | Never silently fill missing days; log every missing date per market and report any fallback rule transparently in the Data Quality Note. |
+| **Source portal downtime or unit mismatches** (CEDA lag / tonnes vs. quintals) | Incomplete recent weeks or 10x arrival errors. | Use CEDA as primary historical source and Agmarknet/`data.gov.in` to fill recent weeks/cross-check; verify arrival units before loading. |
+| **Dirty/invalid client ledger rows** (48 duplicates, 27 test rows, 7 invalid Feb dates, 1,213 `<1,000` per-kg rates, 529 commas in `ADVANCE_ADJ`) | Distorted rates or failed pipeline runs. | Apply deterministic code rules, quarantine invalid/test rows with reasons, and enforce `raw == loaded + quarantined` reconciliation on every run. |
+| **PII exposure in outputs or Git** (`PARTY_NAME`, `MOBILE`) | Privacy breach and non-compliance. | Drop PII immediately at ingest; use only `PARTY_CODE`/`MEMBER_NO` downstream and block PII in CI (`pytest`). |
+| **Unclarified business edge cases** (`Chali` in `REMARKS`, `ADVANCE_ADJ` handling, 50% drop periods) | Rework after implementation. | Pause build past the December first slice until Shwetha Hegde approves the design and confirms the open points. |
+
+---
+
+## 9. Approval & Sign-Off (Day 7 Gate)
 *Build work beyond the first data slice is paused until written approval is received from the client contact in the Team Workspace.*
 
 | Role | Name | Decision | Date |
