@@ -10,3 +10,4 @@ logs/
 *.pdf
 *.parquet
 *.duckdb
+*.pyc
