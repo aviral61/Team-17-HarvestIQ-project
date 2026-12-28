@@ -31,9 +31,9 @@
 - If fewer than 10 valid price days are available, the comparison is marked `"no market data"`.
 - No interpolation is applied.
 
-### 6. Public APMC Market Data Sources
+### 6. Public APMC Market Data Sources *(Team Assumption)*
 
-Daily Shivamogga and Sagar APMC prices and arrivals (December 2025 – November 2026) are sourced from:
+Daily Shivamogga and Sagar APMC prices and arrivals (December 2025 – November 2026) are sourced from the following three public portals (recorded as a **team assumption**):
 
 - **Agmarknet:** https://agmarknet.gov.in
 - **CEDA Agri Market Data:** https://agmarknet.ceda.ashoka.edu.in
@@ -41,9 +41,9 @@ Daily Shivamogga and Sagar APMC prices and arrivals (December 2025 – November 
 
 ### 7. 50% or Greater Member Supply-Drop Comparison and Zero-Supply Rules
 
-#### 7.1 Comparison Periods
+#### 7.1 Comparison Periods *(Team Assumption)*
 
-Since Phase 1 covers a single 12-month window (December 2025 – November 2026) without prior-year data, the supply-drop flag compares:
+Since Phase 1 covers a single 12-month window (December 2025 – November 2026) without prior-year data, the team assumed half-year comparison periods for the supply-drop flag (recorded as a **team assumption**):
 
 - **H1:** December 2025 – May 2026
 - **H2:** June 2026 – November 2026
@@ -65,6 +65,17 @@ Since Phase 1 covers a single 12-month window (December 2025 – November 2026) 
 
 ---
 
-**Status:** Client design review confirmations recorded.
+## 2026-12-28 – December Slice Approval & Recorded Team Assumptions
 
-**Last Updated:** 2026-12-27
+**Client:** Shwetha Hegde
+
+- **Approval Scope:** Approved for the **December 2025 data slice only**. No work beyond December (January–November 2026) will proceed without prior notification to and approval from the client.
+- **Recorded Team Assumptions (per client instruction):**
+  1. **50% Supply-Drop Flag Periods (H1 & H2):** Comparing **H1 (`Dec 2025 – May 2026`)** against **H2 (`Jun 2026 – Nov 2026`)** is recorded explicitly as a **team assumption** (since prior-year data is outside Phase 1 scope).
+  2. **Three Public APMC Market Data Sources:** Using **Agmarknet** (`https://agmarknet.gov.in`), **CEDA Agri Market Data** (`https://agmarknet.ceda.ashoka.edu.in`), and **Open Government Data Platform India** (`https://data.gov.in`) for Shivamogga and Sagar APMC prices and arrivals is recorded explicitly as a **team assumption**.
+
+---
+
+**Status:** Approved for December 2025 data slice only; team assumptions recorded.
+
+**Last Updated:** 2026-12-28
