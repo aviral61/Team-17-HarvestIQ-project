@@ -76,6 +76,34 @@ Since Phase 1 covers a single 12-month window (December 2025 – November 2026) 
 
 ---
 
-**Status:** Approved for December 2025 data slice only; team assumptions recorded.
+## 2026-12-30 – Non-Member (`NM`) & Blank `MEMBER_NO` Exclusion
 
-**Last Updated:** 2026-12-28
+**Client:** Shwetha Hegde (confirming Ganapathi Adiga's 30 Dec instruction)
+
+- **Non-Member (`NM`) Rows (Confirmed):**
+  - `NM` rows remain in the clean tables for full row-count reconciliation (BRD R2) and are shown separately per Business Rule 5.
+  - `NM` rows are **excluded** from member average rate paid, APMC comparison, and tender margin calculations.
+
+- **Blank `MEMBER_NO` Rows *(Provisional Assumption — Pending Client Decision)*:**
+  - Blank `MEMBER_NO` rows are **excluded** from member averages, APMC comparison, and tender margin calculations, and are grouped with the separate non-member group (not treated as members) until the client confirms otherwise.
+
+---
+
+## 2026-12-31 – AGM One-Page Member Statement Change Request *(Accepted by Client)*
+
+**Client:** Shwetha Hegde
+
+- **Request:** Board requested a one-page statement per member for the AGM showing quantity supplied, cooperative average rate paid, and Shivamogga APMC average.
+- **Privacy & Matching Boundary:** All outputs are keyed strictly by `MEMBER_NO` with `PARTY_NAME` and `MOBILE` excluded per BRD R11 and Annexure A.4. Name matching and printing are handled locally inside the cooperative office using its internal member register.
+- **Release 1.0 Interim Deliverable (`2027-01-21`):** Confirmed in writing that a member-level summary CSV keyed by `MEMBER_NO` (total supplied `qty_qtl`, cooperative average `true_rate_paid`, and Shivamogga APMC average) will be delivered by **2027-01-21** alongside the core Release 1.0 deliverables.
+- **Release 2.0 Commitment & Scope Trade-Off:**
+  - **Assumed AGM Date *(Team Assumption)*:** Assumed to be **no earlier than 2027-02-07**.
+  - **Committed Delivery Date:** Automated one-page per-member PDF AGM statements delivered by **2027-01-31** (generated from the reconciled 12-month clean tables).
+  - **Scope Trade-Off:** Arrival forecasting and secondary forecasting model extensions move from Release 2.0 to **Month 3 (`2027-02-21` onward)**, retaining core price forecasting in Release 2.0.
+- **Full 12-Month Build Condition:** Written client approval to load January–November 2026 must be received on or before **2027-01-05**. Any delay in full-year approval past `2027-01-05` shifts the `2027-01-31` delivery date day-for-day.
+
+---
+
+**Status:** Approved for December 2025 data slice only; 30 Dec `NM`/blank `MEMBER_NO` rules recorded; 31 Dec AGM one-page statement Release 2.0 plan accepted by client.
+
+**Last Updated:** 2026-12-31
