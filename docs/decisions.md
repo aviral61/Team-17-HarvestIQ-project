@@ -76,6 +76,28 @@ Since Phase 1 covers a single 12-month window (December 2025 – November 2026) 
 
 ---
 
-**Status:** Approved for December 2025 data slice only; team assumptions recorded.
+## 2026-12-30 – Non-Member (`NM`) & Blank `MEMBER_NO` Exclusion
 
-**Last Updated:** 2026-12-28
+**Client:** Shwetha Hegde (confirming Ganapathi Adiga's 30 Dec instruction)
+
+- **Non-Member (`NM`) Rows (Confirmed):**
+  - `NM` rows remain in the clean tables for full row-count reconciliation (BRD R2) and are shown separately per Business Rule 5.
+  - `NM` rows are **excluded** from member average rate paid, APMC comparison, and tender margin calculations.
+
+- **Blank `MEMBER_NO` Rows *(Provisional Assumption — Pending Client Decision)*:**
+  - Blank `MEMBER_NO` rows are **excluded** from member averages, APMC comparison, and tender margin calculations, and are grouped with the separate non-member group (not treated as members) until the client confirms otherwise.
+
+---
+
+## 2026-12-31 – AGM One-Page Member Statement Change Request *(Pending Client Decision)*
+
+**Client:** Shwetha Hegde
+
+- **Request:** Board requested a one-page statement per member for the AGM showing quantity supplied, cooperative rate paid, and Shivamogga APMC average.
+- **Current Status:** Impact, effort, risk, and trade-offs (Option A: full 1-page PDF batch generator displacing `R15`/`R18` vs. Option B: member-level table/CSV by `MEMBER_NO` in Release 1.0 and formatted PDFs in Release 2.0) submitted for client decision. No new code is started until Shwetha confirms.
+
+---
+
+**Status:** Approved for December 2025 data slice only; team assumptions and 30 Dec `NM`/blank `MEMBER_NO` rules recorded; AGM statement change request pending client decision.
+
+**Last Updated:** 2026-12-31
